@@ -1,6 +1,7 @@
 import express from "express";
 import path from "path";
-import router from "./router"
+import router from "./router";
+import routerAdmin from "./routerAdmin";
 
 /* 1-ENTRANCE */
 const app = express();
@@ -19,6 +20,7 @@ app.set("view engine", "ejs");
 
 
 /* 4-ROUTERS */
-app.use("/", router);
+app.use("/admin", routerAdmin); //BSSR: EJS (Adminka loyihani qurish uchun backenda frontend qurish )
+app.use("/", router); //SPA : REACT (Burak backend serverni REACT loyihamizga REST API server sifatida ishlatamz)
 
 export default app; // module.exports = app;
