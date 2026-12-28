@@ -1,3 +1,49 @@
+/** TASK O:
+
+Shunday function yozing va u har xil qiymatlardan iborat array qabul qilsin.
+Va array ichidagi sonlar yig'indisini hisoblab chiqgan javobni qaytarsin
+
+MASALAN: calculateSumOfNumbers([10, "10", {son: 10}, true, 35]); return 45
+
+Yuqoridagi misolda array tarkibida faqatgina ikkita yagona son mavjud bular 10 hamda 35
+Qolganlari nested bo'lib yoki type'lari number emas. */
+
+// Yechim:
+
+function calculateSumOfNumbers(arr: any[]): number {
+    let sum: number = 0;
+
+    arr.forEach(item => {
+        if (typeof item === "number") {
+            sum += item;
+        }
+    });
+
+    return sum;
+}
+
+console.log(calculateSumOfNumbers([10, "10", {son: 10}, true, 35, 5])); //50
+
+
+
+
+
+
+/* Project Standarts:
+  - Logging standarts
+  - Naming standarts:
+      function, method, variable => CAMEL
+      class => PASCAL
+      folder => KEBAB
+      css => SNAKE
+  - Error handling 
+
+*/
+
+
+
+
+
 /* TASK N:
 
 Shunday function yozing, u string qabul qilsin va string palindrom yani togri oqilganda ham, orqasidan oqilganda ham bir hil oqiladigan soz ekanligini aniqlab boolean qiymat qaytarsin.
