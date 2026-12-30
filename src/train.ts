@@ -1,3 +1,19 @@
+/** TASK P:
+
+Parametr sifatida yagona object qabul qiladigan function yozing.
+Qabul qilingan objectni nested array sifatida convert qilib qaytarsin
+
+MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]] */
+
+// yechim:
+function objectToArray(obj: object): [string, any][] {
+    return Object.entries(obj);
+}
+
+console.log(objectToArray({ name: "David", age: 20 }));
+
+
+
 /** TASK O:
 
 Shunday function yozing va u har xil qiymatlardan iborat array qabul qilsin.
